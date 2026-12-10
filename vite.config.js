@@ -6,3 +6,4 @@ export default defineConfig({
   server:{host:'127.0.0.1',strictPort:true,fs:{strict:true,allow:[root]}},
   build:{sourcemap:false,assetsInlineLimit:0,rollupOptions:{output:{chunkFileNames:'assets/[name]-[hash].js'}}}
 });
+base: './',
